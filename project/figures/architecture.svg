@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1130" viewBox="0 0 1600 1130">
+<rect width="100%" height="100%" fill="#f7f9fc"/>
+<text x="60" y="91" font-family="Microsoft YaHei, sans-serif" font-size="43" font-weight="700" fill="#17304e">长时间任务的微信远程助手</text>
+<text x="60" y="137" font-family="Microsoft YaHei, sans-serif" font-size="25" font-weight="400" fill="#41526a">系统架构初稿  |  离开电脑后，及时获知异常并完成必要操作</text>
+<rect x="60" y="166" width="226" height="39" rx="9" fill="#eaf2ff" stroke="#eaf2ff" stroke-width="1"/>
+<text x="73" y="188" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#305990">蓝色模块为核心任务流程</text>
+<text x="310" y="193" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#41526a">手机微信连接电脑端，协同处理任务状态、操作指令及执行结果</text>
+<polyline points="400,325 550,325" fill="none" stroke="#788aa4" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="550.0,325.0 538.0,319.0 538.0,331.0" fill="#788aa4"/>
+<text x="425" y="303" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#41526a">查询 / 操作</text>
+<polyline points="1050,285 1210,285" fill="none" stroke="#788aa4" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1210.0,285.0 1198.0,279.0 1198.0,291.0" fill="#788aa4"/>
+<text x="1090" y="267" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#41526a">观察请求</text>
+<polyline points="1210,355 1050,355" fill="none" stroke="#788aa4" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1050.0,355.0 1062.0,361.0 1062.0,349.0" fill="#788aa4"/>
+<text x="1090" y="383" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#41526a">识别结果</text>
+<polyline points="760,410 760,500" fill="none" stroke="#788aa4" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="760.0,500.0 766.0,488.0 754.0,488.0" fill="#788aa4"/>
+<text x="782" y="461" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#41526a">执行步骤</text>
+<polyline points="665,500 665,410" fill="none" stroke="#788aa4" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="665.0,410.0 659.0,422.0 671.0,422.0" fill="#788aa4"/>
+<text x="571" y="460" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#41526a">工具反馈</text>
+<polyline points="400,580 475,580 475,405 550,405" fill="none" stroke="#788aa4" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="550.0,405.0 538.0,399.0 538.0,411.0" fill="#788aa4"/>
+<polygon points="400.0,580.0 412.0,586.0 412.0,574.0" fill="#788aa4"/>
+<text x="404" y="483" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#41526a">上下文</text>
+<polyline points="1050,550 1210,550" fill="none" stroke="#788aa4" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1210.0,550.0 1198.0,544.0 1198.0,556.0" fill="#788aa4"/>
+<text x="1090" y="531" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#41526a">监测 / 操作</text>
+<polyline points="1210,620 1050,620" fill="none" stroke="#788aa4" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1050.0,620.0 1062.0,626.0 1062.0,614.0" fill="#788aa4"/>
+<text x="1090" y="651" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#41526a">状态 / 回执</text>
+<polyline points="800,680 800,790" fill="none" stroke="#788aa4" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="800.0,790.0 806.0,778.0 794.0,778.0" fill="#788aa4"/>
+<text x="823" y="739" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#41526a">运行状态与操作证据</text>
+<polyline points="550,825 505,825 505,430 615,430 615,410" fill="none" stroke="#396fc0" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="615.0,410.0 609.0,422.0 621.0,422.0" fill="#396fc0"/>
+<text x="409" y="732" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" fill="#305990">重新观察</text>
+<text x="409" y="762" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" fill="#305990">修正步骤</text>
+<polyline points="550,880 400,880" fill="none" stroke="#788aa4" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="400.0,880.0 412.0,886.0 412.0,874.0" fill="#788aa4"/>
+<text x="423" y="909" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" fill="#41526a">提醒 / 反馈</text>
+<polyline points="1050,920 1210,920" fill="none" stroke="#788aa4" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1210.0,920.0 1198.0,914.0 1198.0,926.0" fill="#788aa4"/>
+<text x="1090" y="900" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#41526a">评测记录</text>
+<polyline points="60,850 25,850 25,325 60,325" fill="none" stroke="#396fc0" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="60.0,325.0 48.0,319.0 48.0,331.0" fill="#396fc0"/>
+<rect x="60" y="245" width="340" height="165" rx="18" fill="#ffffff" stroke="#cdd7e4" stroke-width="2"/>
+<text x="85" y="291" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="700" fill="#1f3656">手机微信入口</text>
+<text x="85" y="336" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#41526a">离开电脑后查询任务</text>
+<text x="85" y="369" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#41526a">回复指令，处理必要操作</text>
+<rect x="550" y="245" width="500" height="165" rx="18" fill="#ffffff" stroke="#cdd7e4" stroke-width="2"/>
+<text x="575" y="291" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="700" fill="#1f3656">AI 任务理解与规划</text>
+<text x="575" y="336" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#41526a">deepseek-flash</text>
+<text x="575" y="369" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#41526a">理解指令、选择工具、承接任务</text>
+<rect x="1210" y="245" width="330" height="165" rx="18" fill="#ffffff" stroke="#cdd7e4" stroke-width="2"/>
+<text x="1235" y="291" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="700" fill="#1f3656">看屏与本地识别</text>
+<text x="1235" y="336" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#41526a">Ling-3.0-flash-VL</text>
+<text x="1235" y="369" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#41526a">本地 OCR / 可访问控件</text>
+<rect x="60" y="500" width="340" height="180" rx="18" fill="#ffffff" stroke="#cdd7e4" stroke-width="2"/>
+<text x="85" y="546" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="700" fill="#1f3656">SQLite 任务记忆</text>
+<text x="85" y="591" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#41526a">历史消息与工作目录</text>
+<text x="85" y="624" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#41526a">任务状态与中间结果</text>
+<rect x="550" y="500" width="500" height="180" rx="18" fill="#eaf2ff" stroke="#7199dc" stroke-width="2"/>
+<text x="575" y="546" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="700" fill="#1f3656">电脑端监控与操作</text>
+<text x="575" y="591" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#41526a">采集日志 / 进程 / 截图 / 控件</text>
+<text x="575" y="624" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#41526a">依据指令调用键鼠与软件工具</text>
+<rect x="1210" y="500" width="330" height="180" rx="18" fill="#ffffff" stroke="#cdd7e4" stroke-width="2"/>
+<text x="1235" y="546" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="700" fill="#1f3656">长时间运行的任务</text>
+<text x="1235" y="591" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#41526a">模型训练 / 性能仿真</text>
+<text x="1235" y="624" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#41526a">运行、报错、等待操作、完成</text>
+<rect x="60" y="790" width="340" height="180" rx="18" fill="#eaf2ff" stroke="#7199dc" stroke-width="2"/>
+<text x="85" y="836" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="700" fill="#1f3656">微信通知与结果反馈</text>
+<text x="85" y="881" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#41526a">发送异常或待操作提醒</text>
+<text x="85" y="914" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#41526a">接收操作指令并回传结果</text>
+<text x="85" y="947" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#41526a">支持同一任务的连续交互</text>
+<rect x="550" y="790" width="500" height="180" rx="18" fill="#eaf2ff" stroke="#7199dc" stroke-width="2"/>
+<text x="575" y="836" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="700" fill="#1f3656">事件判断与操作核验</text>
+<text x="575" y="881" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#41526a">识别运行状态与需要介入的事件</text>
+<text x="575" y="914" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#41526a">检查执行结果并规划后续步骤</text>
+<text x="575" y="947" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#41526a">任务状态、操作记录与反馈同步</text>
+<rect x="1210" y="790" width="330" height="180" rx="18" fill="#eaf2ff" stroke="#7199dc" stroke-width="2"/>
+<text x="1235" y="836" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="700" fill="#1f3656">对照评测</text>
+<text x="1235" y="881" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#41526a">规则告警 / 无反馈修正版</text>
+<text x="1235" y="914" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#41526a">通知召回率 / 操作成功率</text>
+<text x="1235" y="947" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#41526a">反馈准确率 / 通知延迟</text>
+<text x="60" y="1043" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="700" fill="#294969">使用目标：工作人员可以离开电脑处理其他事情，同时及时处理程序运行中的必要操作。</text>
+<text x="60" y="1085" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#41526a">计划以 10 例开发、30 例测试检验持续运行、报错、等待操作及完成四类场景。</text>
+</svg>
